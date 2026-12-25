@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Генератор палитр — 5 цветов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1 class="logo">Палитра<span>.</span></h1>
+
+    <p class="hint">
+      Нажмите <kbd>Пробел</kbd> для новой палитры · <kbd>1</kbd>–<kbd>5</kbd> — замок на цвете
+    </p>
+
+    <div class="bar-actions">
+      <button type="button" class="btn btn--ghost" id="copy-all">Копировать все</button>
+      <button type="button" class="btn btn--primary" id="generate">Сгенерировать</button>
+    </div>
+  </header>
+
+  <main class="palette" id="palette" aria-label="Палитра из 5 цветов"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
